@@ -4,6 +4,8 @@
 
 `Node.js >= 18.17` · `Zero Runtime Dependencies` · `No Build Step` · `100% On-Device AI` · `MIT License`
 
+**Live App (GitHub Pages):** https://tejapriyan.github.io/PixelBoom/
+
 ![PixelBloom Studio showcase card preview](public/og-card.png)
 
 ## Why PixelBloom Studio?

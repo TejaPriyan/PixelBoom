@@ -138,8 +138,8 @@ test('HTTP optimizations & SEO/GEO/AEO discovery: ETag 304, Brotli/Gzip compress
     assert.equal(htmlRes.status, 200);
     const htmlText = await htmlRes.text();
     assert.match(htmlText, /application\/ld\+json/);
-    assert.match(htmlText, /property="og:image" content="\/og-card\.png"/);
-    assert.match(htmlText, /rel="llms-txt" href="\/llms\.txt"/);
+    assert.match(htmlText, /property="og:image" content="(?:\.\/|\/)og-card\.png"/);
+    assert.match(htmlText, /rel="llms-txt" href="(?:\.\/|\/)llms\.txt"/);
 
     // 304 conditional ETag revalidation
     const etag = htmlRes.headers.get('etag');

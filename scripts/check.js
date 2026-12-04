@@ -67,7 +67,7 @@ await check('Pages, styles and manifest point at files that exist', () => {
   const test = (from, ref, base) => {
     if (!ref || /^(data:|#|mailto:|blob:)/.test(ref) || /^https?:/.test(ref)) return;
     const clean = ref.split('#')[0].split('?')[0]; if (!clean) return;
-    const target = clean === '/' ? path.join(pub, 'index.html') : clean.startsWith('/') ? path.join(pub, clean) : path.resolve(base, clean), key = from + '→' + target; if (seen.has(key)) return; seen.add(key);
+    const target = (clean === '/' || clean === './' || clean === '.') ? path.join(pub, 'index.html') : clean.startsWith('/') ? path.join(pub, clean) : path.resolve(base, clean), key = from + '→' + target; if (seen.has(key)) return; seen.add(key);
     if (!exists(target)) bad.push(`${rel(from)} → ${ref}`);
   };
   const html = path.join(pub, 'index.html'); for (const m of read(html).matchAll(/\b(?:href|src)\s*=\s*"([^"]+)"/g)) test(html, m[1], pub);
