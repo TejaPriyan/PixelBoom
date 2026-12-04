@@ -1,0 +1,35 @@
+# PixelBloom Studio — Crawler, Search Engine, & AI Retrieval Directives
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /schema.jsonld
+Disallow: /api/
+
+# Explicit permission for major Search, Answer, & Generative Engine indexers (GEO / AEO)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Relative sitemap path (replace with full origin if deployed behind a public custom domain)
+Sitemap: /sitemap.xml

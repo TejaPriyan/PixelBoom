@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7a3cc9">
+  <meta name="color-scheme" content="light dark">
+  <title>PixelBloom Studio</title>
+
+  <!-- Primary SEO -->
+  <meta name="description" content="Free offline browser photo editor, 11-engine inbuilt on-device AI studio, collage builder, and interactive HTML greeting-card creator. Resize photos in one click, remove backgrounds, colorize B&W photos, restore old prints, and export privately with zero API keys or uploads.">
+  <meta name="keywords" content="local photo editor, on-device AI photo editor, zero API key AI studio, click to resize image, AI background remover offline, B&W photo colorizer, old photo restore, WebGL2 curves HSL grading, interactive HTML greeting card maker, browser collage studio">
+  <meta name="author" content="PixelBloom Studio contributors">
+  <meta name="application-name" content="PixelBloom Studio">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="/">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PixelBloom Studio">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="PixelBloom Studio — 100% Local Photo Editor &amp; Inbuilt AI Studio">
+  <meta property="og:description" content="Edit, click-to-resize, remove backgrounds, colorize B&amp;W photos, generate scenes &amp; stickers, and craft offline Living Greeting Cards in your browser — zero API keys, zero uploads.">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/og-card.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PixelBloom Studio workspace showcase with warm-graded alpine landscape, B&amp;W to colorized split preview, AI terracotta plant cutout, and custom AI sticker.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PixelBloom Studio — 100% Local Photo Editor &amp; Inbuilt AI Studio">
+  <meta name="twitter:description" content="Zero-dependency browser photo editor with click-to-resize tools, 11 inbuilt AI engines, WebGL2 Curves &amp; HSL grading, and offline Living Cards.">
+  <meta name="twitter:image" content="/og-card.png">
+  <meta name="twitter:image:alt" content="PixelBloom Studio photo editor &amp; inbuilt AI showcase preview">
+
+  <!-- Icons, Manifest & AI/Crawler Discovery (GEO / AEO) -->
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icon.svg">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+  <link rel="llms-txt" href="/llms.txt">
+  <link rel="alternate" type="application/ld+json" href="/schema.jsonld">
+
+  <!-- Critical Path Optimization (Zero External Requests) -->
+  <link rel="preload" href="/css/fonts.css" as="style">
+  <link rel="preload" href="/css/app.css" as="style">
+  <link rel="modulepreload" href="/js/main.js">
+  <link rel="modulepreload" href="/js/config.js">
+  <link rel="modulepreload" href="/js/app.js">
+  <link rel="modulepreload" href="/js/ui/dom.js">
+  <link rel="stylesheet" href="/css/fonts.css">
+  <link rel="stylesheet" href="/css/app.css">
+
+  <!-- Answer Engine & Generative Engine Structured Data (Schema.org JSON-LD; non-executable data block) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "/#app",
+        "name": "PixelBloom Studio",
+        "alternateName": "PixelBloom",
+        "url": "/",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Photo Editor & Greeting Card Studio",
+        "operatingSystem": "Any Modern Web Browser",
+        "softwareVersion": "0.2.0",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "/og-card.png",
+        "screenshot": "/og-card.png",
+        "description": "Zero-dependency client-side photo editor, 11-engine inbuilt on-device AI studio, collage builder, and interactive HTML5 greeting-card creator with zero API keys and zero uploads.",
+        "featureList": [
+          "Click-to-resize photo controls (+10%, +25%, -10%, -25%, Small, Medium, Fit, Fill, live scale slider, pixel dimensions)",
+          "5 built-in generated studio sample photos plus 1-click Showcase Edit usable without uploading files",
+          "11 inbuilt on-device AI tools: Cutout, Pyramid Object Eraser, Magic Replace, 2x Super-Upscale, Outpaint, Background Generator, Die-Cut Stickers, B&W Colorizer, Old Photo Restore, Portrait Retouch, 7-Language Wishes",
+          "WebGL2 GPU color grading pipeline with RGB Tone Curves, 8-channel HSL Mixer, and Split-Compare View",
+          "Offline ISO QR code stamps, Recipe DNA presets, 300-DPI print sheets, and HTML5 Living Envelope Greeting Cards"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does PixelBloom Studio require API keys or cloud accounts?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. All 11 inbuilt AI engines and every photo editing tool execute 100% locally inside your browser with zero API keys, zero subscriptions, and zero uploads." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do my photos stay private on my device?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Photos never leave your browser, EXIF and GPS tags are stripped automatically on export, and the local server returns 410 inbuilt_on_device on /api/ai/* routes." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I resize a photo to look larger or smaller?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Click any photo in the canvas, then click Make smaller (-15% / -25%), Make larger (+15% / +25%), Small, Medium, Fit, or Fill, drag the Scale slider, or enter exact pixel dimensions." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I generate and edit images right away without uploading files?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Launch any of the 5 built-in procedural studio photos or click Try Showcase Edit on the Home screen to experiment immediately." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="app" class="app">
+    <main style="max-width:860px;margin:40px auto;padding:24px;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55">
+      <h1>PixelBloom Studio — 100% Local Photo Editor &amp; Inbuilt AI Studio</h1>
+      <p>Edit photos, click to resize larger or smaller, run 11 inbuilt on-device AI tools (Cutout, Object Eraser, Magic Replace, 2x Super-Upscale, Outpaint, Background Generator, Stickers, B&amp;W Colorizer, Old Photo Restore, Portrait Retouch, and 7-Language Wishes), design collages, and export interactive HTML5 Living Cards — completely in your browser with zero API keys and zero uploads.</p>
+      <section aria-label="Frequently Asked Questions">
+        <h2>Quick Answers</h2>
+        <dl>
+          <dt><strong>Does PixelBloom Studio need any API key?</strong></dt>
+          <dd>No. Every AI tool runs locally using pure JavaScript typed arrays, OKLab color math, and WebGL2 shaders.</dd>
+          <dt><strong>Do photos stay on my device?</strong></dt>
+          <dd>Yes. Nothing is uploaded to external servers, and exports automatically strip EXIF and GPS tags.</dd>
+          <dt><strong>Can I edit without uploading photos?</strong></dt>
+          <dd>Yes. Choose from 5 generated studio photos or open the multi-layer Showcase Edit directly on launch.</dd>
+        </dl>
+      </section>
+    </main>
+  </div>
+  <noscript><p style="padding:24px;font-family:system-ui">PixelBloom Studio needs JavaScript enabled to run the canvas editor and on-device AI tools in your browser. See <a href="/llms.txt">/llms.txt</a> for documentation.</p></noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

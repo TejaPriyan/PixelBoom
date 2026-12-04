@@ -1,0 +1,44 @@
+# PixelBloom Studio — Complete Technical & Answer Reference (GEO / AEO)
+
+PixelBloom Studio (v0.2.0) is an open-source, MIT-licensed photo editor, on-device AI studio, collage builder, and interactive greeting-card maker built entirely on standard web APIs and Node.js built-in modules.
+
+## Direct Answers to Common Questions
+
+### Does PixelBloom Studio require API keys, subscriptions, or accounts?
+No. PixelBloom Studio requires zero API keys, zero sign-ups, and zero paid subscriptions. All 11 AI tools execute locally in browser memory via client-side JavaScript typed arrays and Canvas/WebGL2 pipelines.
+
+### Do photos ever leave my device?
+No. All photo decoding, editing, AI cutouts, inpainting, upscaling, color grading, card authoring, IndexedDB project storage, and image exports run entirely inside your browser. The included Node server explicitly returns HTTP `410 inbuilt_on_device` for `/api/ai/*` routes to prevent accidental uploads, and raster exports strip EXIF/GPS metadata cleanly.
+
+### How can a user resize a photo to make it larger or smaller and edit it?
+Click any photo on the stage to open the floating context toolbar (`Make smaller −15%`, `Fit to canvas`, `Make larger +15%`, `Edit photo (Adjust)`, `Crop & rotate`) and the **Size & fit** section in the Design panel (`−25%`, `−10%`, `+10%`, `+25%`, `Small`, `Medium`, `Fit`, `Fill`, a continuous `Scale on canvas` slider, exact pixel width/height inputs, and a proportions lock toggle), plus one-click buttons to jump directly into `Adjust`, `Filters`, `Crop`, `Cutout`, `Enhance`, `AI Studio`, or `Focus bokeh`.
+
+### Can users try editing immediately without uploading their own image files?
+Yes. PixelBloom Studio includes 5 deterministic procedural studio images (`Golden Alps`, `Sakura Twilight`, `Vintage Harbour (B&W)`, `Cyber Neon Grid`, and `Studio Terrarium`) accessible right from the Home screen and Editor panel, as well as a one-click **Try Showcase Edit** demo containing a resizable hero photo, photo-filled typography, AI sticker, QR code stamp, retro date stamp, and gallery frame.
+
+## Complete 11 Inbuilt On-Device AI Engines
+
+| Tool ID | Engine | Algorithm & Implementation |
+| --- | --- | --- |
+| `removeBackground` | AI Subject Cutout | 6-prototype OKLab border clustering, saliency + elliptical face protection, geodesic step-barrier flood fill, $O(N)$ Edge-Aware Guided Filter contour snapping, edge color-fringe decontamination (`public/js/core/local-ai.js`). |
+| `erase` | AI Object Eraser | Coarse-to-fine multi-scale Pyramid PatchMatch texture synthesis (`public/js/core/local-ai.js`). |
+| `inpaint` | AI Magic Replace | Structural object erase followed by prompt-guided lighting-harmonised synthesis. |
+| `upscale` | AI Super-Resolution 2× | Separable Lanczos-3 resampling + Iterative Back-Projection (IBP) + halo-clamped Laplacian crispening. |
+| `outpaint` | AI Photo Expand | Horizon- and seam-aware lateral and vertical canvas extension (`16:9`, `3:2`, `1:1`, `4:5`, `9:16`). |
+| `generateBackground` | AI Background Generator | Prompt parser driving 4-octave FBM clouds, sunsets, aurora starfields, mountain silhouettes, marble veins, sakura bokeh. |
+| `makeSticker` | AI Die-Cut Sticker | Prompt-parsed procedural artwork extruded with a smooth white vinyl die-cut border via 2D squared Euclidean Distance Transform. |
+| `colorize` | AI B&W Photo Colorizer | Spatial sky, botanical texture, and portrait priors in perceptual OKLab propagated across boundaries via luminance-guided filtering. |
+| `restore` | AI Old Photo Restore | 5×5 local smooth impulse dust/scratch detection + automatic inpainting + aged cast recovery. |
+| `retouch` | AI Portrait Retouch | Skin-selective YCbCr mask + 3-band frequency separation smoothing tones while preserving pores and texture. |
+| `writeWishes` | AI Multilingual Wishes | Context-weaving 7-language NLG composer (`en`, `es`, `fr`, `de`, `pt`, `it`, `hi`) for cards. |
+
+## Computer Vision, Color Grading & Export Capabilities
+
+- **Computer Vision (`public/js/core/vision.js`):** Saliency map estimation, face & sensitive-region (plates/text/badges) privacy scanner, smart focal-point cover cropping, Reinhard OKLab reference color-grade transfer, and monocular depth-map bokeh.
+- **Color Grading (`public/js/core/gl-pipeline.js`, `imaging.js`):** Hardware-accelerated WebGL2 shader pipeline with seamless CPU fallback, Tone Curves (`RGB`, `R`, `G`, `B`), 8-channel HSL Mixer, Vibrance, Dehaze, Clarity, live RGB Histogram, and Stage Split-Compare Curtain.
+- **Creative Publishing:** Offline ISO QR Code Generator (`qr.js`), Shareable Style Recipe DNA (`PB1:...`), Photo-Filled Display Text, 4-Shot Photo Booth Strip, Retro Date Stamp, 300-DPI Print Card Sheet, and self-contained offline HTML5 Living Envelope Card (`card-export.js`).
+
+## Security, Standards & Optimization
+
+- **Strict CSP & Zero External Requests:** `default-src 'self'`, `script-src 'self'`, `connect-src 'self'`, `object-src 'none'`, `frame-ancestors 'none'`, `Referrer-Policy: no-referrer`, `X-Frame-Options: DENY`.
+- **HTTP Performance:** Built-in Brotli (`br`) and Gzip (`gzip`) compression, weak `ETag` + `304 Not Modified` conditional responses, `Vary: Accept-Encoding`, immutable font caching, and browser ES `<link rel="modulepreload">` / CSS preload hints.

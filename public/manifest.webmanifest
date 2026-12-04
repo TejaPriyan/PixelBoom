@@ -1,0 +1,12 @@
+{
+  "name": "PixelBloom Studio",
+  "short_name": "PixelBloom",
+  "description": "Zero-dependency offline photo editor, 11-engine inbuilt AI studio, collages, and living HTML greeting cards in your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ff",
+  "theme_color": "#7a3cc9",
+  "categories": ["photo", "design", "utilities"],
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "screenshots": [{ "src": "/og-card.png", "sizes": "1200x630", "type": "image/png", "form_factor": "wide" }]
+}

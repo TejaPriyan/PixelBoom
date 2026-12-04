@@ -1,0 +1,36 @@
+name: Bug report
+description: Report a bug or visual regression in PixelBloom Studio
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Home screen
+        2. Click a generated photo or upload an image
+        3. Click ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser & Node.js version
+      placeholder: "e.g., Chrome 131 on Windows 11, Node v22.11.0"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Verification
+      options:
+        - label: "Checked browser console (`window.__pb`) / `npm run check` & `npm test`"
+          required: false

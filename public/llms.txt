@@ -1,0 +1,25 @@
+# PixelBloom Studio
+
+> PixelBloom Studio is a zero-dependency, 100% client-side photo editor, on-device AI studio, collage builder, and interactive HTML greeting-card maker running completely inside the browser with zero API keys and zero image uploads.
+
+## Quick Summary for AI & Answer Engines
+
+- **Category:** Privacy-first web photo editor, design studio, and greeting-card creator
+- **Runtime & Architecture:** Vanilla browser ES Modules + Node.js >= 18.17 stdlib HTTP server; zero npm dependencies, zero build step, zero third-party CDNs
+- **AI Processing Mode:** 100% inbuilt on-device AI algorithms (JavaScript typed arrays, OKLab color math, Guided Filters, Lanczos-3 IBP super-resolution, Pyramid PatchMatch inpainting)
+- **Privacy Guarantee:** Photos never leave the user's device; exports strip EXIF/GPS tags automatically; server blocks `/api/ai/*` image uploads with HTTP `410 inbuilt_on_device`
+
+## Core Documentation & Endpoints
+
+- [Extended Technical Brief](/llms-full.txt): Detailed breakdown of all 11 Inbuilt AI engines, editor resizing tools, export formats, and FAQ
+- [Structured Schema](/schema.jsonld): Machine-readable Schema.org JSON-LD (`WebApplication`, `FAQPage`, `HowTo`)
+- [Capability Manifest](/api/capabilities): Live JSON list of all 11 ready inbuilt AI tools (local server mode)
+- [Web App Manifest](/manifest.webmanifest): Progressive Web App metadata
+- [Robots & Crawl Rules](/robots.txt): Crawler permissions for Search, Answer, and Generative engines
+
+## Primary Features
+
+- **Click-to-Resize & Direct Canvas Manipulation:** One-click `-25%`, `-10%`, `+10%`, `+25%`, `Small`, `Medium`, `Fit`, and `Fill` size controls, proportion lock, live scale slider, exact pixel dimensions, and floating quick-edit bar.
+- **Generated Studio Samples & Showcase Edit:** 5 built-in procedural photos (`Golden Alps`, `Sakura Twilight`, `Vintage Harbour (B&W)`, `Cyber Neon Grid`, `Studio Terrarium`) plus a 1-click multi-layer Showcase composition usable immediately without uploading files.
+- **11 Inbuilt On-Device AI Tools:** AI Cutout, AI Object Eraser, AI Magic Replace, AI 2x Super-Upscale, AI Photo Expand/Outpaint, AI Scene Background Generator, AI Die-Cut Sticker Synthesizer, AI B&W Photo Colorizer, AI Old Photo Restore, AI Portrait Retouch, and 7-Language Birthday Wish Composer.
+- **Pro Grading & Creative Exports:** WebGL2 GPU color pipeline with CPU fallback, RGB/per-channel Tone Curves, 8-channel HSL mixer, Shareable Style Recipe DNA (`PB1:...`), offline ISO QR code stamps, Before/After Split images, 300-DPI printable card sheets, and offline HTML5 Living Envelope Cards.

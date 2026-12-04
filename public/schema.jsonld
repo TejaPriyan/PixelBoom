@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "/#app",
+      "name": "PixelBloom Studio",
+      "alternateName": "PixelBloom",
+      "url": "/",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Photo Editor & Greeting Card Studio",
+      "operatingSystem": "Any Modern Web Browser (Windows, macOS, Linux, ChromeOS, iOS, Android)",
+      "browserRequirements": "Requires JavaScript, HTML5 Canvas, and WebGL2 or CPU 2D Canvas",
+      "softwareVersion": "0.2.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": "/og-card.png",
+      "screenshot": "/og-card.png",
+      "description": "Free, privacy-first browser photo editor, inbuilt 11-engine AI studio, collage builder, and offline interactive greeting-card maker with zero API keys and zero uploads.",
+      "featureList": [
+        "100% client-side execution with zero external AI API keys and zero photo uploads",
+        "Click-to-resize photo controls (+10%, +25%, -10%, -25%, Small, Medium, Fit, Fill, slider, exact pixel dimensions)",
+        "11 inbuilt on-device AI tools: AI Cutout, Pyramid Object Eraser, Magic Replace, 2x Super-Upscale, Outpaint, Background Generator, Die-Cut Stickers, B&W Colorizer, Old Photo Restore, Portrait Retouch, 7-Language Wish Writer",
+        "WebGL2 GPU color grading pipeline with RGB Tone Curves, 8-channel HSL Color Mixer, and Split-Compare View",
+        "5 built-in procedural studio sample photos and a 1-click multi-layer Showcase Edit",
+        "Offline ISO QR code generator, 300-DPI print sheets, and standalone HTML5 Living Envelope Greeting Cards"
+      ],
+      "inLanguage": ["en", "es", "fr", "de", "pt", "it", "hi"]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does PixelBloom Studio require API keys or cloud accounts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. PixelBloom Studio requires zero API keys, accounts, or subscriptions. All 11 AI engines and every editing tool run directly on your device inside the browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my photos uploaded to external servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your photos never leave your device. Editing, AI processing, IndexedDB saving, and exporting happen 100% locally in your browser, and exported images strip EXIF/GPS location tags automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I resize a photo to look larger or smaller in PixelBloom Studio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Click any photo in the canvas to select it, then click the Make smaller (-15% / -25%), Make larger (+15% / +25%), Small, Medium, Fit, or Fill buttons, drag the Scale slider, or enter exact pixel dimensions in the Size & fit panel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test PixelBloom Studio without uploading my own photos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Open any of the 5 built-in generated studio photos (Golden Alps, Sakura Twilight, Vintage Harbour B&W, Cyber Neon Grid, or Studio Terrarium) or click Try Showcase Edit right on the Home screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What inbuilt AI tools are included offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PixelBloom Studio includes AI Cutout, Pyramid Object Eraser, Magic Replace, 2x Lanczos IBP Upscale, Outpaint Photo Expand, Scene Background Generator, Die-Cut Sticker Synthesizer, B&W Photo Colorizer, Old Photo Scratch Restore, Portrait Retouch, and a 7-language Birthday Wish Composer."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "/#howto",
+      "name": "How to edit, resize, and enhance photos offline in PixelBloom Studio",
+      "description": "Open or generate a studio photo, adjust its size with one click, run inbuilt AI and color edits, and export privately.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open a photo or generated studio sample",
+          "text": "Click Start with a photo, drag an image onto the Home screen, choose one of the 5 generated studio photos, or click Try Showcase Edit."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Click to resize and position",
+          "text": "Select any photo layer and click Make smaller, Make larger, Small, Medium, Fit, or Fill in the floating toolbar or Size & fit panel."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Apply inbuilt AI and pro color edits",
+          "text": "Use Adjust (WebGL2 exposure, Curves, HSL), Filters, Crop, Cutout, Enhance, or AI Studio tools without leaving your device."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Export cleanly without GPS metadata",
+          "text": "Click Export to save crisp PNG/JPEG/WebP files, Before/After Split comparisons, 300-DPI folded card sheets, or offline Living Envelope HTML cards."
+        }
+      ]
+    }
+  ]
+}
